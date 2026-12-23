@@ -12,41 +12,7 @@ environments:
     infra_credentials_path: secret/data/test/dev/openstack
     dns_credentials_path: secret/data/test/dev/dns
 
-clusters:
-  - name: test-cluster
-    env_name: dev
-    dir: clusters/test-cluster
-    infra_repo: git::https://<git-host>/<org>/infra-service-test.git
-    module_path: modules/demo
-    module_version: v0.1.0
-    worker_count: 2
-    base_image: test-linux-image
-
-networks:
-  - name: test-network
-    env_name: dev
-    dir: networks/test-network
-    infra_repo: git::https://<git-host>/<org>/infra-service-test.git
-    module_path: modules/demo
-    module_version: v0.1.0
-    cidr: 10.200.0.0/16
-
-gateways:
-  - name: test-gateway
-    env_name: dev
-    dir: gateways/test-gateway
-    infra_repo: git::https://<git-host>/<org>/infra-service-test.git
-    module_path: modules/demo
-    module_version: v0.1.0
-    gateway_name: dev-gateway
-
-infra:
-  - name: test-app
-    env_name: dev
-    dir: infra/test-app
-    infra_repo: git::https://<git-host>/<org>/infra-service-test.git
-    module_path: modules/demo
-    module_version: v0.1.0
-    app_name: demo
-    args:
-      backend: django
+clusters: []
+networks: []
+gateways: []
+infra: []
