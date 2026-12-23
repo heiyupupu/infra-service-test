@@ -1,6 +1,6 @@
 version: 1
 command_and_control: test
-infra_service_domain: http://127.0.0.1:8080
+infra_service_domain: http://127.0.0.1:8081
 
 environments:
   - name: dev
